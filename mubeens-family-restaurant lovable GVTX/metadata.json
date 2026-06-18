@@ -1,0 +1,10 @@
+{
+  "name": "Mubeen's Family Restaurant",
+  "description": "Premium restaurant reservation platform. Elegant, warm, with multi-language support, real-time sync, and digital menu book.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

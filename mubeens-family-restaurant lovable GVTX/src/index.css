@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=JetBrains+Mono&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", sans-serif;
+  --font-serif: "Playfair Display", "Times New Roman", serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-cursive: "Alex Brush", cursive;
+}
+
+/* Float Animation for soft, luxury non-distracting backgrounds */
+@keyframes delicateFloat {
+  0% {
+    transform: translateY(0px) rotate(0deg);
+    opacity: 0.03;
+  }
+  50% {
+    transform: translateY(-20px) rotate(5deg);
+    opacity: 0.08;
+  }
+  100% {
+    transform: translateY(0px) rotate(0deg);
+    opacity: 0.03;
+  }
+}
+
+.bg-floating-logo-1 {
+  animation: delicateFloat 12s ease-in-out infinite;
+}
+
+.bg-floating-logo-2 {
+  animation: delicateFloat 18s ease-in-out infinite;
+  animation-delay: 3s;
+}
+
+/* Used by <MubeensLogo animated /> for the floating, breathing logo backdrop */
+@keyframes logoFloat {
+  0%, 100% { transform: translateY(0px) rotate(-1.5deg) scale(1); }
+  50% { transform: translateY(-18px) rotate(1.5deg) scale(1.035); }
+}
+
+/* Book-page 3D flip helper (used by <BookPage />) */
+.menu-book-perspective { perspective: 1800px; }
+
+/* Custom scrollbar matching branding */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 5px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #D4A017;
+  border-radius: 4px;
+}

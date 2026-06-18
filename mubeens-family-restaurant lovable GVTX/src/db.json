@@ -1,0 +1,175 @@
+{
+  "users": [],
+  "bookings": [],
+  "menu": [
+    {
+      "id": "m1",
+      "name": {
+        "uz": "To'y Oshi (Palov)",
+        "ru": "Плов Свадебный",
+        "en": "Wedding Plov (Osh)"
+      },
+      "description": {
+        "uz": "Yumshoq lahm go‘sht, devzira guruch va sarxil sabzidan tayyorlangan an'anaviy palov.",
+        "ru": "Традиционный узбекский плов из нежного мяса, риса девзира и моркови.",
+        "en": "Traditional Uzbek plov made with tender beef, devzira rice, and sweet carrots."
+      },
+      "price": 45000,
+      "category": "Main"
+    },
+    {
+      "id": "m2",
+      "name": {
+        "uz": "Qozon Kabob",
+        "ru": "Казан Кебаб",
+        "en": "Kazan Kebab"
+      },
+      "description": {
+        "uz": "Muntazam qovurilgan kartoshka va ziravorlar bilan pishirilgan qo'y go‘shti.",
+        "ru": "Сочная баранина на косточке с хрустящим золотистым картофелем и специями.",
+        "en": "Juicy bone-in mutton served with crispy golden potatoes and local spices."
+      },
+      "price": 55000,
+      "category": "Main"
+    },
+    {
+      "id": "m3",
+      "name": {
+        "uz": "Sershira Mantilar",
+        "ru": "Сочные Манты (5 шт)",
+        "en": "Juicy Manti (5 pcs)"
+      },
+      "description": {
+        "uz": "Bug'da pishirilgan, mayda to'g'ralgan qo‘y go‘shti va piyozli xamir taom.",
+        "ru": "Традиционные сочные манты на пару с начинкой из говядины и лука.",
+        "en": "Steamed thin-dough dumplings filled with minced hand-cut beef and onions."
+      },
+      "price": 35000,
+      "category": "Main"
+    },
+    {
+      "id": "m4",
+      "name": {
+        "uz": "Sarxil Shakarap Salati",
+        "ru": "Салат Шакарап",
+        "en": "Shakarap Tomato Salad"
+      },
+      "description": {
+        "uz": "Yupqa to'g'ralgan pomidor, piyoz va o'tlar bilan tayyorlangan milliy salat.",
+        "ru": "Свежие помидоры, лук и зелень, мелко нарезанные и приправленные солью.",
+        "en": "Thinly sliced ripe tomatoes, sweet red onions, and fresh herbs."
+      },
+      "price": 15000,
+      "category": "Salad"
+    },
+    {
+      "id": "m5",
+      "name": {
+        "uz": "Assorti Shashlik",
+        "ru": "Ассорти Шашлык",
+        "en": "Mixed Skewers Shashlik"
+      },
+      "description": {
+        "uz": "Qo'y va go'sht qiymalaridan tayyorlangan 4 xil mazali kaboblar to'plami.",
+        "ru": "Ассорти из 4 видов сочного шашлыка (баранина, говядина, люля).",
+        "en": "A premium platter of 4 different tender grilled skewers (mutton, beef, lula)."
+      },
+      "price": 70000,
+      "category": "Main"
+    },
+    {
+      "id": "m6",
+      "name": {
+        "uz": "Limonli Ko'k Choy",
+        "ru": "Зеленый Чай с Лимоном",
+        "en": "Fragrant Green Tea with Lemon"
+      },
+      "description": {
+        "uz": "Muborak obihayot suvidan tayyorlangan issiq xushbo'y choy va limon bo'laklari",
+        "ru": "Традиционный горячий зеленый чай с добавлением ломтиков лимона.",
+        "en": "Traditional hot green tea infuses with fresh lemon slices."
+      },
+      "price": 10000,
+      "category": "Drink"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "cabin1",
+      "name": "Cabin 1",
+      "capacity": "4",
+      "price": 50000,
+      "bgImage": "https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800&auto=format&fit=crop",
+      "isActive": true
+    },
+    {
+      "id": "cabin2",
+      "name": "Cabin 2",
+      "capacity": "4",
+      "price": 50000,
+      "bgImage": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=800&auto=format&fit=crop",
+      "isActive": true
+    },
+    {
+      "id": "cabin3",
+      "name": "Cabin 3",
+      "capacity": "4",
+      "price": 52000,
+      "bgImage": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=800&auto=format&fit=crop",
+      "isActive": true
+    },
+    {
+      "id": "cabin4",
+      "name": "Cabin 4",
+      "capacity": "4",
+      "price": 55000,
+      "bgImage": "https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=800&auto=format&fit=crop",
+      "isActive": true
+    },
+    {
+      "id": "vipCabin",
+      "name": "VIP Cabin",
+      "capacity": "10+",
+      "price": 120000,
+      "bgImage": "https://images.unsplash.com/photo-1578474846511-04ba529f0b88?q=80&w=800&auto=format&fit=crop",
+      "isActive": true
+    }
+  ],
+  "promos": [
+    {
+      "code": "MUBEEN10",
+      "discount": 10,
+      "isActive": true
+    },
+    {
+      "code": "FAMILYVIP",
+      "discount": 20,
+      "isActive": true
+    }
+  ],
+  "adminConfig": {
+    "aiInstructions": "Mubeen's Family Restaurant is located in the beautiful city center. Open daily from 11:00 AM to 11:00 PM. We host birthdays, weddings, and family gatherings. Our Cabins are highly secured, child-friendly, and very cozy.",
+    "telegramToken": "",
+    "telegramChatId": "",
+    "roomPricing": {
+      "cabin1": 50000,
+      "cabin2": 50000,
+      "cabin3": 50000,
+      "cabin4": 50000,
+      "vipCabin": 120000
+    },
+    "animationsEnabled": true,
+    "themeIntensity": "radiant",
+    "bMusicEnabled": true,
+    "notificationsEnabled": true,
+    "seasonalPricing": "normal"
+  },
+  "logs": [
+    {
+      "id": "l1",
+      "timestamp": "2026-06-18T06:42:10.770Z",
+      "action": "System Boot",
+      "description": "Mubeen's Family Restaurant system launched successfully."
+    }
+  ]
+}
